@@ -1,0 +1,18 @@
+{
+  "name": "data-squad",
+  "description": "Squad de 7 estrategistas data-driven — analytics (Kaushik), CLV (Fader), growth (Ellis), community (Spinks), customer success (Mehta), audience (Kao).",
+  "version": "1.0.0",
+  "author": {
+    "name": "Synkra AIOS"
+  },
+  "license": "MIT",
+  "keywords": [
+    "analytics",
+    "growth",
+    "customer-success",
+    "community",
+    "clv",
+    "metrics",
+    "retention"
+  ]
+}

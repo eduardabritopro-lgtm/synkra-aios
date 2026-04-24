@@ -1,0 +1,18 @@
+{
+  "name": "design-squad",
+  "description": "Squad de design operations — 3 experts (Brad Frost, Dan Mall, Dave Malouf) + 4 especialistas + 1 orquestrador. Design systems, UX, UI, visual.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Synkra AIOS"
+  },
+  "license": "MIT",
+  "keywords": [
+    "design-systems",
+    "ux",
+    "ui",
+    "atomic-design",
+    "components",
+    "design-ops",
+    "visual-design"
+  ]
+}

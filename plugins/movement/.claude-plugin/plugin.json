@@ -1,0 +1,18 @@
+{
+  "name": "movement",
+  "description": "Squad de 7 agentes para construcao de movimentos. Fenomenologia, identidade, manifestos, ciclos de crescimento, medicao de impacto.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Synkra AIOS"
+  },
+  "license": "MIT",
+  "keywords": [
+    "movement",
+    "community",
+    "social-impact",
+    "identity",
+    "manifesto",
+    "growth-cycles",
+    "phenomenology"
+  ]
+}

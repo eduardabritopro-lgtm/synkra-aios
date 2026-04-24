@@ -1,0 +1,18 @@
+{
+  "name": "advisory-board",
+  "description": "Board de 11 conselheiros estrategicos — Ray Dalio, Charlie Munger, Naval Ravikant, Peter Thiel, Reid Hoffman, Simon Sinek, Brene Brown, e mais.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Synkra AIOS"
+  },
+  "license": "MIT",
+  "keywords": [
+    "strategy",
+    "investment",
+    "leadership",
+    "mental-models",
+    "scaling",
+    "purpose",
+    "entrepreneurship"
+  ]
+}

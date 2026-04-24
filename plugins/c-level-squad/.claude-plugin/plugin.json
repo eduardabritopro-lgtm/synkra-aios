@@ -1,0 +1,18 @@
+{
+  "name": "c-level-squad",
+  "description": "C-suite virtual de 6 executivos — CEO (Vision Chief), COO, CMO, CTO, CIO, CAIO. Estrategia, operacoes, marketing, tecnologia, AI.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Synkra AIOS"
+  },
+  "license": "MIT",
+  "keywords": [
+    "c-suite",
+    "strategy",
+    "operations",
+    "marketing",
+    "technology",
+    "ai",
+    "leadership"
+  ]
+}

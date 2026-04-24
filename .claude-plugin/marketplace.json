@@ -1,0 +1,209 @@
+{
+  "name": "synkra-squads",
+  "owner": {
+    "name": "Synkra AIOS"
+  },
+  "metadata": {
+    "description": "12 squads estratégicos (144+ agentes, 144+ commands) para copywriting, traffic, branding, storytelling, data, design, C-level, advisory, cybersecurity, movement, Hormozi e Claude Code mastery.",
+    "version": "1.0.0",
+    "pluginRoot": "../plugins"
+  },
+  "plugins": [
+    {
+      "name": "advisory-board",
+      "source": "../plugins/advisory-board",
+      "description": "Board de 11 conselheiros estrategicos — Ray Dalio, Charlie Munger, Naval Ravikant, Peter Thiel, Reid Hoffman, Simon Sinek, Brene Brown, e mais.",
+      "version": "1.0.0",
+      "keywords": [
+        "strategy",
+        "investment",
+        "leadership",
+        "mental-models",
+        "scaling",
+        "purpose",
+        "entrepreneurship"
+      ]
+    },
+    {
+      "name": "brand-squad",
+      "source": "../plugins/brand-squad",
+      "description": "O squad definitivo de estratégia de marca — 10 pensadores lendários de branding clonados como agentes de IA, mais 4 especialistas funcionais e 1 orquestrador. Cobre brand equity, posicionamento, identidade, arquitetura e crescimento.",
+      "version": "1.0.0",
+      "keywords": [
+        "branding",
+        "brand-strategy",
+        "positioning",
+        "identity",
+        "naming",
+        "archetype",
+        "storybrand",
+        "brand-equity",
+        "brand-architecture",
+        "luxury"
+      ]
+    },
+    {
+      "name": "c-level-squad",
+      "source": "../plugins/c-level-squad",
+      "description": "C-suite virtual de 6 executivos — CEO (Vision Chief), COO, CMO, CTO, CIO, CAIO. Estrategia, operacoes, marketing, tecnologia, AI.",
+      "version": "1.0.0",
+      "keywords": [
+        "c-suite",
+        "strategy",
+        "operations",
+        "marketing",
+        "technology",
+        "ai",
+        "leadership"
+      ]
+    },
+    {
+      "name": "claude-code-mastery",
+      "source": "../plugins/claude-code-mastery",
+      "description": "ALL agents understand AIOS-core architecture",
+      "version": "1.0.0",
+      "keywords": [
+        "claude-code",
+        "hooks",
+        "skills",
+        "subagents",
+        "mcp",
+        "plugins",
+        "agent-teams",
+        "customization",
+        "integration",
+        "context-engineering",
+        "roadmap",
+        "aios"
+      ]
+    },
+    {
+      "name": "copy-squad",
+      "source": "../plugins/copy-squad",
+      "description": "Squad de elite com 23 agentes de copywriting — 22 copywriters lendários + 1 orquestrador. Cobre direct response, email, funis, VSLs, cartas de vendas, ofertas e copywriting de marca.",
+      "version": "1.0.0",
+      "keywords": [
+        "copywriting",
+        "direct-response",
+        "sales-letter",
+        "email",
+        "vsl",
+        "funnel",
+        "headline",
+        "offer",
+        "ad-copy",
+        "launch",
+        "brand-copy"
+      ]
+    },
+    {
+      "name": "cybersecurity",
+      "source": "../plugins/cybersecurity",
+      "description": "Squad de 15 agentes de ciberseguranca. Pentest, red team, blue team, AppSec, incident response, recon, exploitation — tudo com framework etico.",
+      "version": "1.0.0",
+      "keywords": [
+        "pentesting",
+        "red-team",
+        "blue-team",
+        "appsec",
+        "network-security",
+        "vulnerability",
+        "incident-response"
+      ]
+    },
+    {
+      "name": "data-squad",
+      "source": "../plugins/data-squad",
+      "description": "Squad de 7 estrategistas data-driven — analytics (Kaushik), CLV (Fader), growth (Ellis), community (Spinks), customer success (Mehta), audience (Kao).",
+      "version": "1.0.0",
+      "keywords": [
+        "analytics",
+        "growth",
+        "customer-success",
+        "community",
+        "clv",
+        "metrics",
+        "retention"
+      ]
+    },
+    {
+      "name": "design-squad",
+      "source": "../plugins/design-squad",
+      "description": "Squad de design operations — 3 experts (Brad Frost, Dan Mall, Dave Malouf) + 4 especialistas + 1 orquestrador. Design systems, UX, UI, visual.",
+      "version": "1.0.0",
+      "keywords": [
+        "design-systems",
+        "ux",
+        "ui",
+        "atomic-design",
+        "components",
+        "design-ops",
+        "visual-design"
+      ]
+    },
+    {
+      "name": "hormozi-squad",
+      "source": "../plugins/hormozi-squad",
+      "description": "Squad de 16 agentes implementando os frameworks de Alex Hormozi. Offers, leads, pricing, sales, content, hooks, launch, retention, scaling.",
+      "version": "1.0.0",
+      "keywords": [
+        "hormozi",
+        "offers",
+        "leads",
+        "pricing",
+        "sales",
+        "scaling",
+        "content",
+        "hooks",
+        "business"
+      ]
+    },
+    {
+      "name": "movement",
+      "source": "../plugins/movement",
+      "description": "Squad de 7 agentes para construcao de movimentos. Fenomenologia, identidade, manifestos, ciclos de crescimento, medicao de impacto.",
+      "version": "1.0.0",
+      "keywords": [
+        "movement",
+        "community",
+        "social-impact",
+        "identity",
+        "manifesto",
+        "growth-cycles",
+        "phenomenology"
+      ]
+    },
+    {
+      "name": "storytelling",
+      "source": "../plugins/storytelling",
+      "description": "Squad de 12 mestres do storytelling. Mitologia, screenwriting, narrativa pessoal, business storytelling, improviso, pitching, movimentos sociais.",
+      "version": "1.0.0",
+      "keywords": [
+        "storytelling",
+        "narrative",
+        "screenplay",
+        "presentation",
+        "pitch",
+        "improv",
+        "brand-story"
+      ]
+    },
+    {
+      "name": "traffic-masters",
+      "source": "../plugins/traffic-masters",
+      "description": "Squad de 16 agentes especialistas em trafego pago. Facebook, YouTube, Google Ads, media buying, creative analysis, scaling, tracking.",
+      "version": "1.0.0",
+      "keywords": [
+        "traffic",
+        "ads",
+        "facebook",
+        "google",
+        "youtube",
+        "media-buying",
+        "creative",
+        "scaling",
+        "tracking"
+      ]
+    }
+  ]
+}

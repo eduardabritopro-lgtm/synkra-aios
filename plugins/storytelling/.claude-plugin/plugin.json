@@ -1,0 +1,18 @@
+{
+  "name": "storytelling",
+  "description": "Squad de 12 mestres do storytelling. Mitologia, screenwriting, narrativa pessoal, business storytelling, improviso, pitching, movimentos sociais.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Synkra AIOS"
+  },
+  "license": "MIT",
+  "keywords": [
+    "storytelling",
+    "narrative",
+    "screenplay",
+    "presentation",
+    "pitch",
+    "improv",
+    "brand-story"
+  ]
+}

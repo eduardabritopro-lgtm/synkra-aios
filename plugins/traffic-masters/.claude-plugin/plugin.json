@@ -1,0 +1,20 @@
+{
+  "name": "traffic-masters",
+  "description": "Squad de 16 agentes especialistas em trafego pago. Facebook, YouTube, Google Ads, media buying, creative analysis, scaling, tracking.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Synkra AIOS"
+  },
+  "license": "MIT",
+  "keywords": [
+    "traffic",
+    "ads",
+    "facebook",
+    "google",
+    "youtube",
+    "media-buying",
+    "creative",
+    "scaling",
+    "tracking"
+  ]
+}

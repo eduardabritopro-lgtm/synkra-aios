@@ -1,0 +1,20 @@
+{
+  "name": "hormozi-squad",
+  "description": "Squad de 16 agentes implementando os frameworks de Alex Hormozi. Offers, leads, pricing, sales, content, hooks, launch, retention, scaling.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Synkra AIOS"
+  },
+  "license": "MIT",
+  "keywords": [
+    "hormozi",
+    "offers",
+    "leads",
+    "pricing",
+    "sales",
+    "scaling",
+    "content",
+    "hooks",
+    "business"
+  ]
+}

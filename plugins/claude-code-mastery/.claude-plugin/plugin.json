@@ -1,0 +1,23 @@
+{
+  "name": "claude-code-mastery",
+  "description": "ALL agents understand AIOS-core architecture",
+  "version": "1.0.0",
+  "author": {
+    "name": "Synkra AIOS"
+  },
+  "license": "MIT",
+  "keywords": [
+    "claude-code",
+    "hooks",
+    "skills",
+    "subagents",
+    "mcp",
+    "plugins",
+    "agent-teams",
+    "customization",
+    "integration",
+    "context-engineering",
+    "roadmap",
+    "aios"
+  ]
+}

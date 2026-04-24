@@ -1,0 +1,21 @@
+{
+  "name": "brand-squad",
+  "description": "O squad definitivo de estratégia de marca — 10 pensadores lendários de branding clonados como agentes de IA, mais 4 especialistas funcionais e 1 orquestrador. Cobre brand equity, posicionamento, identidade, arquitetura e crescimento.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Synkra AIOS"
+  },
+  "license": "MIT",
+  "keywords": [
+    "branding",
+    "brand-strategy",
+    "positioning",
+    "identity",
+    "naming",
+    "archetype",
+    "storybrand",
+    "brand-equity",
+    "brand-architecture",
+    "luxury"
+  ]
+}

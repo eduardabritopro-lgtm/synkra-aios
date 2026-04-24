@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(rm -rf .claude)",
+      "Bash(node install-squads.js)",
+      "Bash(mkdir -p \"C:/Users/eduar/.claude/agents\" \"C:/Users/eduar/.claude/commands\")",
+      "Bash(cp -r \"C:/Users/eduar/OneDrive/Documentos/Claude/Projects/Franchising/squads/.claude/agents/.\" \"C:/Users/eduar/.claude/agents/\")",
+      "Bash(cp -r \"C:/Users/eduar/OneDrive/Documentos/Claude/Projects/Franchising/squads/.claude/commands/.\" \"C:/Users/eduar/.claude/commands/\")",
+      "Read(//c/Users/eduar/.claude/**)"
+    ]
+  }
+}
